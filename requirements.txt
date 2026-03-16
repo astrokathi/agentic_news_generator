@@ -1,0 +1,11 @@
+crewai
+mkdocs
+pyyaml
+duckduckgo-search
+beautifulsoup4
+requests
+litellm
+crewai_tools
+dotenv
+ollama
+ddgs

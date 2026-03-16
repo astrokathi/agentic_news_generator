@@ -1,0 +1,14 @@
+not_needed/docs
+not_needed/mkdocs.yml
+not_needed/tools
+.env
+not_needed/.python-version
+not_needed/main.py
+.DS_Store
+
+
+# Pyenv related
+venv
+
+# IDE realted
+.idea
